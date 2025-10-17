@@ -1,9 +1,10 @@
-import { test, expect } from '@playwright/test';
+import { test } from '@playwright/test';
+import { HomePage } from './Pages/HomePage';
 
-test('test', async ({ page }) => {
-  await page.goto('https://rc-store.com.ua/');
-  await page.getByRole('textbox', { name: 'Знайдіть свої товари тут' }).click();
-  await page.getByRole('textbox', { name: 'Знайдіть свої товари тут' }).fill('FPV дрон');
-  await page.getByRole('button', { name: 'Search' }).click();
-  await page.getByText('FPV Дрон 10 Дюймів').click();
+test('Пошук товару та відкриття першого результату', async ({ page }) => {
+  const homePage = new HomePage(page);
+
+  await homePage.goto();
+  await homePage.search('FPV дрон');
+  await homePage.openFirstProduct();
 });
