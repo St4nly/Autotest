@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","623","PUT - Update the pet info","chromium","Thu Nov 06 13:45:30 GMT 2025","passed","Thu Nov 06 13:45:30 GMT 2025","Petstore API - Pet CRUD","Api/User.spec.ts","",""
+"","626","POST - Create a new pet","chromium","Thu Nov 06 13:45:30 GMT 2025","passed","Thu Nov 06 13:45:30 GMT 2025","Petstore API - Pet CRUD","Api/User.spec.ts","",""
+"","8","Пошук товару та відкриття першого результату","chromium","Thu Nov 06 13:37:26 GMT 2025","failed","Thu Nov 06 13:37:26 GMT 2025","","test-4.spec.ts","",""

@@ -1,0 +1,2 @@
+UPDATE Status: 200
+UPDATE Response: {"id":9223372036854775807,"name":"Buffy Updated","photoUrls":["https://example.com/photo2.jpg"],"tags":[],"status":"sold"}

@@ -1,0 +1,2 @@
+CREATE Status: 200
+CREATE Response: {"id":880,"name":"Buffy","photoUrls":["https://example.com/photo.jpg"],"tags":[],"status":"available"}
